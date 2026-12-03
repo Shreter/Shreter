@@ -20,6 +20,7 @@ I build scalable operations, optimize business processes and leverage technology
 **Data & Analytics:** Excel • Google Sheets • Power Query • SQL
 
 **Automation & Tech:** Python • Git • AI
+
 **Project Management:** Trello • Jira • Confluence
 
 
